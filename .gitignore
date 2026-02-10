@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+venv.bak/
+
+# PyInstaller / Packaging
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.log
+.env
+.env.local
+conversations/
+
+# Hugging Face Cache (contains large model files)
+.cache/
+*.ckpt
+*.safetensors
+*.bin
+*.h5
+*.onnx
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+
+# Secrets (safety net)
+*secret*
+*password*
+*token*
+*key.txt
+credentials.json

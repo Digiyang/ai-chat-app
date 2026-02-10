@@ -1,0 +1,22 @@
+# Core AI Integration - Hugging Face
+transformers==4.46.3
+torch==2.5.1
+accelerate==1.2.1
+protobuf==5.29.2
+huggingface-hub==0.26.5
+# sentencepiece==0.2.0  # Optional: needed for some models (requires cmake to build)
+
+# GUI Framework
+PyQt6==6.8.0
+PyQt6-sip==13.9.0
+
+# Document Parsing
+PyMuPDF==1.24.14
+python-docx==1.1.2
+
+# Database
+# SQLite is built into Python, no additional package needed
+
+# Additional utilities
+python-dotenv==1.0.1
+requests==2.32.3
