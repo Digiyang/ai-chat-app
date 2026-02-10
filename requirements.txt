@@ -1,5 +1,5 @@
 # Core AI Integration - Hugging Face
-transformers==4.46.3
+transformers==4.53.0
 torch==2.5.1
 accelerate==1.2.1
 protobuf==5.29.2
