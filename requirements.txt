@@ -2,7 +2,7 @@
 transformers==4.46.3
 torch==2.5.1
 accelerate==1.2.1
-protobuf==5.29.2
+protobuf==5.29.6
 huggingface-hub==0.26.5
 # sentencepiece==0.2.0  # Optional: needed for some models (requires cmake to build)
 
